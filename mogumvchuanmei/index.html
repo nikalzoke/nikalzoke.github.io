@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇mv传媒视频_MV拍摄制作公司_短视频内容服务</title>
+<meta name="description" content="蘑菇mv传媒视频专注音乐影像与短视频内容制作，提供MV拍摄、品牌短片、艺人视觉包装与后期调色，让每条视频都具备传播力。">
+<meta name="keywords" content="蘑菇mv传媒视频,MV拍摄制作公司,短视频内容服务,音乐影像制作,品牌短片拍摄">
+<link rel="canonical" href="https://www.mushroommv.example/">
+<meta property="og:title" content="蘑菇mv传媒视频_MV拍摄制作公司_短视频内容服务">
+<meta property="og:description" content="专注音乐影像与短视频内容制作，MV拍摄、品牌短片、艺人视觉包装与后期调色一站式交付。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.mushroommv.example/#org",
+      "name": "蘑菇mv传媒视频",
+      "alternateName": "蘑菇MV传媒视频制作团队",
+      "url": "https://www.mushroommv.example/",
+      "description": "蘑菇mv传媒视频是一支专注音乐影像与短视频内容制作的团队，提供MV拍摄、品牌短片、艺人视觉包装、短视频栏目策划与后期调色服务。",
+      "foundingDate": "2019",
+      "areaServed": "中国大陆",
+      "knowsAbout": ["MV拍摄制作","音乐影像","品牌短片","短视频内容运营","后期调色"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mushroommv.example/#site",
+      "url": "https://www.mushroommv.example/",
+      "name": "蘑菇mv传媒视频",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.mushroommv.example/#org"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#12453a;
+  --brand-soft:#e6f1ed;
+  --accent:#f2a65a;
+  --accent-deep:#8a4a12;
+  --ink:#14201d;
+  --muted:#546661;
+  --bg:#f4f7f6;
+  --card:#ffffff;
+  --line:#dbe6e2;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(20,32,29,.08);
+  --shadow-lg:0 18px 44px rgba(20,32,29,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.25;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.28rem);font-weight:800;letter-spacing:.02em;
+  text-decoration:none;color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent-deep);background:linear-gradient(180deg,transparent 62%,rgba(242,166,90,.45) 62%)}
+.nav{display:flex;align-items:center;gap:clamp(.7rem,1.8vw,1.6rem)}
+.nav a{
+  position:relative;text-decoration:none;font-size:.95rem;font-weight:600;color:var(--muted);
+  padding:.4rem 0;transition:color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;
+  background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.nav-toggle{
+  display:none;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% 12%,rgba(242,166,90,.28),transparent 70%),
+    linear-gradient(135deg,#103f34 0%,#1f6f5c 52%,#2c8d75 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffe0bd;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:900;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.1vw + .7rem,1.2rem);color:rgba(255,255,255,.9);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-size:.98rem;font-weight:700;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b1c06;box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{background:#ffb96d}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-outline:hover{background:var(--brand-soft)}
+.hero-stats{list-style:none;display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);padding:0;margin:0}
+.hero-stats li{font-size:.9rem;color:rgba(255,255,255,.85)}
+.hero-stats b{display:block;font-size:clamp(1.4rem,2.4vw,2rem);font-weight:900;color:#fff;line-height:1.2}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-media img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+
+/* Sections */
+.section{padding:clamp(2.8rem,6vw,5rem) 0}
+.section-head{max-width:44rem;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.section-tag{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .72rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section h2{font-size:clamp(1.55rem,3.2vw,2.2rem);font-weight:900;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.about-text p{color:#22322e}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.about-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.6rem}
+.about-list li{
+  display:flex;gap:.65rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .9rem;font-size:.95rem;color:#22322e;
+}
+.about-list li::before{content:"◆";color:var(--accent);font-size:.8rem;line-height:1.7}
+
+/* Services */
+.services{background:#fff;border-block:1px solid var(--line)}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.service-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,2.2vw,1.6rem);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d5cc}
+.service-card h3{font-size:1.12rem;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem}
+.service-card .badge{
+  width:34px;height:34px;flex:none;border-radius:10px;background:var(--brand);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:800;
+}
+.service-card p{margin:0;color:var(--muted);font-size:.96rem}
+
+/* Works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:700;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 220px;max-width:300px}
+.search-box input{
+  width:100%;padding:.55rem 1rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.16)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.work-thumb{position:relative;overflow:hidden}
+.work-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(18,69,58,.88);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.24rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.work-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.05rem;margin:0;color:var(--brand-dark)}
+.work-body p{margin:0;font-size:.93rem;color:var(--muted);flex:1}
+.work-actions{display:flex;align-items:center;gap:.6rem;margin-top:.4rem}
+.like-btn,.save-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .2s;
+}
+.like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:#ffe9e2;border-color:#e2846a;color:#a63d1c}
+.save-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+.empty-hint.show{display:block}
+
+/* Process */
+.process{background:linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);border-top:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:clamp(1.8rem,4vw,2.6rem)}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:var(--brand)}
+.stat span{font-size:.9rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:clamp(1rem,2.4vw,1.6rem)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;transition:transform .25s,box-shadow .25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:900;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.35rem}
+.step p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* Voices */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.voice{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.3rem;box-shadow:var(--shadow);
+}
+.voice p{font-size:.96rem;color:#22322e;margin-bottom:.9rem}
+.voice cite{font-style:normal;font-weight:800;color:var(--brand-dark);font-size:.92rem}
+.voice cite span{display:block;font-weight:600;color:var(--muted);font-size:.84rem;margin-top:.15rem}
+
+/* FAQ */
+.faq{background:#fff;border-block:1px solid var(--line)}
+.faq-list{max-width:56rem}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1.05rem 2.4rem 1.05rem 0;position:relative;
+  font-weight:800;color:var(--brand-dark);font-size:1rem;transition:color .2s;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--brand)}
+.faq-item summary::after{
+  content:"+";position:absolute;right:.4rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;font-weight:400;color:var(--brand);transition:transform .25s;
+}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{padding:0 2.4rem 1.1rem 0;margin:0;color:var(--muted);font-size:.95rem}
+
+/* Contact */
+.contact{
+  background:linear-gradient(135deg,#12453a,#1f6f5c 60%,#2c8d75);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.4rem,3vw,2.5rem);align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.contact h2{color:#fff;font-size:clamp(1.5rem,3vw,2rem)}
+.contact p{color:rgba(255,255,255,.88);margin-bottom:1.2rem}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.contact-side{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:16px;padding:1.2rem 1.3rem;
+}
+.contact-side ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;font-size:.92rem;color:rgba(255,255,255,.92)}
+.contact-side li b{color:#ffe0bd;display:block;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* Footer */
+.site-footer{background:#12201d;color:#c7d5d1;margin-top:clamp(2.4rem,6vw,4rem);padding:clamp(2rem,4vw,3rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem)}
+.footer-logo{font-weight:900;color:#fff;font-size:1.1rem;margin-bottom:.5rem}
+.site-footer p{font-size:.9rem;margin:.3rem 0}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c7d5d1;text-decoration:none;transition:color .2s}
+.site-footer a:hover{color:#ffce97}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:clamp(1.4rem,3vw,2rem);padding-top:1rem;font-size:.84rem;color:#8fa39e;text-align:center}
+
+/* Floating */
+.to-top{
+  position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transform:translateY(10px);transition:all .28s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:clamp(4.4rem,10vw,5.6rem);transform:translate(-50%,12px);
+  background:#12201d;color:#fff;padding:.72rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .28s;z-index:80;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  display:none;position:fixed;inset:0;background:rgba(18,32,29,.6);
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal.open{display:flex}
+.modal-panel{
+  background:#fff;border-radius:20px;padding:clamp(1.3rem,3vw,2rem);width:min(480px,94vw);
+  max-height:88vh;overflow:auto;box-shadow:var(--shadow-lg);position:relative;
+}
+.modal-panel h3{color:var(--brand-dark);font-size:1.24rem;margin-bottom:.4rem}
+.modal-panel > p{color:var(--muted);font-size:.93rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#d6e7e1}
+.modal form{display:grid;gap:.75rem;margin-top:1rem}
+.modal label{display:grid;gap:.3rem;font-size:.88rem;font-weight:700;color:var(--muted)}
+.modal input,.modal select,.modal textarea{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdfc;
+}
+.modal input:focus,.modal select:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,92,.15)}
+.modal .btn-primary{width:100%;margin-top:.3rem}
+.form-tip{font-size:.88rem;color:var(--brand);font-weight:700;min-height:1.2em;margin:0}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;text-align:left}
+  .hero-media{max-width:560px}
+  .hero-media img{aspect-ratio:16/10}
+  .about-grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;gap:.2rem;
+    background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem 0;border-bottom:1px solid #f0f5f3}
+  .nav a::after{display:none}
+}
+@media (max-width:640px){
+  .hero-stats{gap:1.2rem 1.8rem}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .faq-item summary{font-size:.96rem}
+  .faq-item p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">蘑菇<span>mv</span>传媒视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">品牌简介</a>
+      <a href="#services">服务矩阵</a>
+      <a href="#works">作品案例</a>
+      <a href="#process">制作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作预约</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">音乐影像 · 短视频内容 · 品牌视觉</p>
+        <h1>蘑菇mv传媒视频</h1>
+        <p class="lead">蘑菇mv传媒视频是一支专注音乐影像与短视频内容的制作团队。我们把一首歌的旋律翻译成画面，把品牌的表达压缩进十五秒，把艺人身上最打动人的瞬间留在镜头里。从策划到成片，一条链路拍到底。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄档期</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>320+</b>支成片交付</li>
+          <li><b>46</b>位合作艺人</li>
+          <li><b>7天</b>平均交付周期</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/mushroommv-hero/900/1000" alt="蘑菇mv传媒视频团队在片场架设灯光，为艺人拍摄音乐短片的现场" width="900" height="1000">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag">品牌简介</span>
+          <h2>把歌里的情绪，拍成看得见的画面</h2>
+          <p>蘑菇mv传媒视频成立于 2019 年，团队由导演、摄影、剪辑、调色与音乐统筹组成。我们相信一支好的 MV 不是把歌词逐一拍成画面，而是找到歌曲里那个说不出口的情绪，再用光线、运动与节奏把它讲清楚。</p>
+          <p>从前期策划、分镜脚本、场地勘景，到拍摄执行与后期调色，蘑菇mv传媒视频提供一条完整的制作链路。无论是一首原创单曲的音乐短片、一支品牌形象片，还是一档需要长期更新的短视频栏目，我们都能按照内容节奏给出可落地、可复用、可放大的方案。</p>
+          <p>我们尤其擅长在有限预算里做取舍：把预算放在最影响观感的地方——画面质感、节奏卡点与音乐情绪的对齐，而不是堆砌无用的镜头。</p>
+          <ul class="about-list">
+            <li>音乐短片与艺人 MV 全案拍摄</li>
+            <li>品牌形象片与产品短片制作</li>
+            <li>短视频栏目策划与批量稳定产出</li>
+            <li>后期剪辑、调色与音画同步打磨</li>
+          </ul>
+        </div>
+        <figure class="about-media">
+          <img src="https://picsum.photos/seed/mushroommv-about/900/720" alt="蘑菇mv传媒视频的剪辑室，调色师正在为音乐短片做后期调色" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">服务矩阵</span>
+        <h2>四条主线，覆盖音乐与短视频的常见需求</h2>
+        <p>蘑菇mv传媒视频的服务按内容目标而不是按拍摄时长划分，先明确要解决的传播问题，再决定镜头语言与拍摄规模。</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3><span class="badge">01</span>MV 拍摄制作</h3>
+          <p>从选曲定位、概念提案、分镜设计到现场拍摄与成片交付，完整承接原创单曲与艺人主打歌的音乐影像全案。</p>
+        </article>
+        <article class="service-card">
+          <h3><span class="badge">02</span>品牌短片</h3>
+          <p>为品牌讲一个有画面的故事，时长 15 秒到 3 分钟灵活配置，适配发布会、社媒投放与线下大屏多种使用场景。</p>
+        </article>
+        <article class="service-card">
+          <h3><span class="badge">03</span>艺人视觉包装</h3>
+          <p>单曲封面动态化、宣发物料、舞台 LIVE 影像与人物纪录短片，帮助艺人建立统一而有记忆点的视觉识别。</p>
+        </article>
+        <article class="service-card">
+          <h3><span class="badge">04</span>短视频栏目</h3>
+          <p>周更栏目的策划、拍摄与模板化调色，统一画面风格与节奏结构，让内容可持续更新而不失控。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">作品案例</span>
+        <h2>近期完成的音乐影像与短视频案例</h2>
+        <p>按类型筛选，或直接搜索片名，快速了解蘑菇mv传媒视频在不同预算与题材下的成片效果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="作品类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="music">音乐短片</button>
+          <button class="chip" data-filter="artist">艺人 MV</button>
+          <button class="chip" data-filter="brand">品牌短片</button>
+          <button class="chip" data-filter="series">短视频栏目</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品名称或导演" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-cat="music" data-title="潮汐线 音乐短片 林漾">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-tide/800/600" alt="音乐短片《潮汐线》的夜景镜头，歌手站在江边堤岸上" loading="lazy" width="800" height="600">
+            <span class="work-tag">音乐短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《潮汐线》</h3>
+            <p>以城市夜色为舞台的抒情单曲影像，用长焦与慢门捕捉灯光流动，副歌以升降镜头完成情绪释放。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="artist" data-title="山海来信 艺人MV 陈屿">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-mountain/800/600" alt="艺人MV《山海来信》在清晨山路上拍摄的行走镜头" loading="lazy" width="800" height="600">
+            <span class="work-tag">艺人 MV</span>
+          </div>
+          <div class="work-body">
+            <h3>《山海来信》</h3>
+            <p>两日两地拍摄，把海岸与山路的空镜剪进主歌，人物表演线条克制，画面留白多，气质干净。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="brand" data-title="早安咖啡 品牌短片 拾光">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-coffee/800/600" alt="品牌短片《早安咖啡》中咖啡师手冲过程的近景特写" loading="lazy" width="800" height="600">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《早安咖啡》</h3>
+            <p>三十秒产品短片，实拍手冲细节加微距特写，节奏跟随咖啡注水声推进，用于社媒投放与门店大屏。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">142</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="series" data-title="零点电台 短视频栏目 周更">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-radio/800/600" alt="短视频栏目《零点电台》录制现场的调音台与话筒" loading="lazy" width="800" height="600">
+            <span class="work-tag">短视频栏目</span>
+          </div>
+          <div class="work-body">
+            <h3>《零点电台》</h3>
+            <p>周更音乐访谈栏目，固定三机位与统一调色模板，单期两小时内完成拍摄，保证长期稳定更新。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">73</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="brand" data-title="手作纪 纪录片式短片 木质工坊">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-craft/800/600" alt="纪录片式短片《手作纪》中木工双手打磨木料的画面" loading="lazy" width="800" height="600">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《手作纪》</h3>
+            <p>纪录片手法的品牌人物短片，同期声保留完整，减少旁白，用工艺过程本身支撑品牌的可信度。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">88</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="music" data-title="蘑菇现场 LIVE 影像 舞台">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv-live/800/600" alt="蘑菇现场 LIVE 影像，乐手在舞台灯光下演奏吉他" loading="lazy" width="800" height="600">
+            <span class="work-tag">音乐短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《蘑菇现场》</h3>
+            <p>小型演出现场的多机位 LIVE 影像，音轨独立录制后期对位，兼顾现场感与画面的稳定清晰。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">115</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的作品，试着换一个关键词，或切换到“全部”类型。</p>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">制作流程</span>
+        <h2>从沟通到交付，每一步都有明确节点</h2>
+        <p>流程透明，节点可查。蘑菇mv传媒视频把制作拆成四段，每一段结束时你都会拿到可确认的成果物。</p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><b>320+</b><span>累计交付成片</span></div>
+        <div class="stat"><b>46</b><span>合作艺人与乐队</span></div>
+        <div class="stat"><b>18</b><span>覆盖拍摄城市</span></div>
+        <div class="stat"><b>7天</b><span>标准交付周期</span></div>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <span class="num">1</span>
+          <h3>沟通与定位</h3>
+          <p>明确歌曲或产品的核心情绪、目标人群与投放场景，确定画面基调和预算分配方式。</p>
+        </article>
+        <article class="step">
+          <span class="num">2</span>
+          <h3>策划与分镜</h3>
+          <p>输出创意概念、场景清单与分镜脚本，把节奏卡点与镜头时长写到可执行的颗粒度。</p>
+        </article>
+        <article class="step">
+          <span class="num">3</span>
+          <h3>现场拍摄</h3>
+          <p>勘景、机位、灯光与人员分组提前确认，现场按分镜推进并预留即兴补拍空间。</p>
+        </article>
+        <article class="step">
+          <span class="num">4</span>
+          <h3>后期与交付</h3>
+          <p>粗剪、精剪、调色与音画对齐，按不同平台比例输出多版文件，交付即用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">合作口碑</span>
+        <h2>合作方与艺人的真实反馈</h2>
+      </div>
+      <div class="voice-grid">
+        <blockquote class="voice">
+          <p>“他们对旋律的理解很到位，副歌前那段空白没有加多余镜头，成片出来后所有人都说舒服。”</p>
+          <cite>林漾<span>独立唱作人</span></cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“拍摄期只有两天，蘑菇mv传媒视频提前给了三版分镜，现场几乎没有浪费时间，交付也比约定提前。”</p>
+          <cite>周牧<span>音乐厂牌内容负责人</span></cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“品牌短片里没有堆形容词，全用工艺过程的画面说话，客户看完当场确认了投放计划。”</p>
+          <cite>沈知妍<span>手作品牌主理人</span></cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2>拍摄前最常被问到的几个问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>拍摄一支 MV 通常需要多长时间？</summary>
+          <p>常规单曲 MV 从确认概念到交付成片约两到四周，其中拍摄日通常一到两天，后期七到十天。若需要跨城取景或特殊场地报批，我们会提前在排期中预留时间。</p>
+        </details>
+        <details class="faq-item">
+          <summary>只有一首歌，没有完整概念，可以做吗？</summary>
+          <p>可以。蘑菇mv传媒视频的第一步就是概念梳理，我们会根据歌曲的情绪、歌词意象和你的个人特质给出两到三个方向，确认后再进入分镜环节。</p>
+        </details>
+        <details class="faq-item">
+          <summary>预算有限时，应该优先保留哪些投入？</summary>
+          <p>建议优先保留画面质感相关的部分：摄影设备、灯光方案和后期调色。场景数量和演员规模更容易调整，我们会在报价表中标注弹性项，让取舍一目了然。</p>
+        </details>
+        <details class="faq-item">
+          <summary>短视频栏目可以按月打包合作吗？</summary>
+          <p>可以。按周更或双周更的节奏签约，使用统一的分镜模板与调色模板，单期拍摄时间压缩在两小时以内，适合需要长期稳定产出的内容团队。</p>
+        </details>
+        <details class="faq-item">
+          <summary>成片会提供哪些版本和格式？</summary>
+          <p>默认交付横版与竖版两套成片，并提供高码率存档文件与平台压缩版本，包含字幕或不含字幕均可按需出片。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>把下一支片的想法，交给我们试试</h2>
+          <p>告诉我们曲目、时长和拍摄城市，蘑菇mv传媒视频会在一个工作日内回电，给出初步方案与档期建议。也可以先把你正在筹备的项目描述发过来，我们一起判断用什么镜头语言最划算。</p>
+          <div class="contact-actions">
+            <button class="btn btn-primary" type="button" id="openModal">预约拍摄档期</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <a class="btn btn-ghost" href="#works">再看一遍作品</a>
+          </div>
+        </div>
+        <div class="contact-side">
+          <ul>
+            <li><b>拍摄城市</b>总部常驻 + 18 城可出发拍摄</li>
+            <li><b>档期响应</b>工作日 24 小时内回复</li>
+            <li><b>成片交付</b>横版 / 竖版 / 多平台压缩版</li>
+            <li><b>合作方式</b>单支定制、季度打包、长期栏目约</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">蘑菇mv传媒视频</p>
+        <p>专注音乐影像与短视频内容的制作团队，用镜头把情绪讲清楚。</p>
+        <p>更新于 2026 年 12 月</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">MV 拍摄制作</a></li>
+          <li><a href="#services">品牌短片拍摄</a></li>
+          <li><a href="#services">艺人视觉包装</a></li>
+          <li><a href="#services">短视频栏目策划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 蘑菇mv传媒视频 · 保留所有权利</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约拍摄档期</h3>
+    <p>填写后，我们会在一个工作日内回电确认拍摄需求与拍摄城市。</p>
+    <form id="contactForm">
+      <label>称呼
+        <input type="text" name="name" placeholder="怎么称呼你" required>
+      </label>
+      <label>联系方式
+        <input type="text" name="contact" placeholder="微信或手机号" required>
+      </label>
+      <label>项目类型
+        <select name="type">
+          <option>MV 拍摄制作</option>
+          <option>品牌短片</option>
+          <option>艺人视觉包装</option>
+          <option>短视频栏目</option>
+        </select>
+      </label>
+      <label>需求说明
+        <textarea name="msg" rows="3" placeholder="曲目、时长、拍摄城市等"></textarea>
+      </label>
+      <button class="btn btn-primary" type="submit">提交预约</button>
+      <p class="form-tip" id="formTip" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 收起' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = currentFilter === 'all' || card.dataset.cat.indexOf(currentFilter) !== -1;
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchQuery = q === '' || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      numEl.textContent = pressed ? count - 1 : count + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏，可稍后查看');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制，分享给需要的朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 预约弹窗 */
+  var modal = document.getElementById('contactModal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  var formTip = document.getElementById('formTip');
+  var contactForm = document.getElementById('contactForm');
+
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    var firstInput = modal.querySelector('input');
+    if(firstInput) firstInput.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    formTip.textContent = '';
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = (contactForm.elements.name.value || '').trim();
+    formTip.textContent = name ? (name + '，预约信息已提交，我们会尽快回电确认档期。') : '预约信息已提交，我们会尽快回电确认档期。';
+    contactForm.reset();
+    setTimeout(function(){
+      closeModal();
+      showToast('预约已提交，感谢关注蘑菇mv传媒视频');
+    }, 1600);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
