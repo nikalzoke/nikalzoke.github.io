@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇传媒在线mv_华语音乐影像在线观看_MV发布平台</title>
+<meta name="description" content="蘑菇传媒在线MV是专注华语音乐影像的品牌官网，提供原创MV在线观看、MV拍摄制作与发行服务，用画面记录每一首歌的故事与声音。">
+<meta name="keywords" content="蘑菇传媒在线mv,在线MV,华语音乐影像,原创MV制作,MV发布平台">
+<meta name="theme-color" content="#123b33">
+<meta property="og:title" content="蘑菇传媒在线mv_华语音乐影像在线观看_MV发布平台">
+<meta property="og:description" content="原创MV在线观看、拍摄制作与发行，蘑菇传媒在线MV把每一首歌放进真实的画面。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#15211e;
+    --ink-soft:#41524e;
+    --bg:#f2f6f5;
+    --surface:#ffffff;
+    --primary:#1f6b5c;
+    --primary-deep:#123b33;
+    --accent:#f26a4b;
+    --line:#d8e4e1;
+    --radius:16px;
+    --shadow:0 22px 45px -28px rgba(15,45,39,.55);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:88px}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:1rem;
+    line-height:1.75;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7fc2b2;outline-offset:2px}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    position:relative;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    height:68px;
+  }
+  .logo{
+    display:inline-flex;align-items:center;gap:.55rem;
+    text-decoration:none;font-weight:800;font-size:1.1rem;letter-spacing:.01em;
+    color:var(--primary-deep);
+  }
+  .logo-mark{
+    width:30px;height:30px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  }
+  .nav-list{
+    display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;
+  }
+  .nav-list a{
+    display:block;padding:.5rem .85rem;border-radius:999px;
+    text-decoration:none;font-size:.94rem;color:var(--ink-soft);
+    transition:background .18s,color .18s;
+  }
+  .nav-list a:hover{background:#e6efed;color:var(--primary-deep)}
+  .nav-toggle{
+    display:none;align-items:center;gap:.4rem;
+    font:inherit;font-size:.9rem;color:var(--primary-deep);
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.5rem .95rem;cursor:pointer;
+  }
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border:none;border-radius:999px;padding:.85rem 1.6rem;
+    font-family:inherit;font-size:1rem;font-weight:600;cursor:pointer;
+    text-decoration:none;
+    transition:transform .18s,background .18s,box-shadow .18s;
+  }
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 12px 26px -14px rgba(242,106,75,.9)}
+  .btn-accent:hover{background:#e05a3c;transform:translateY(-2px)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2)}
+  .btn-solid{background:var(--primary);color:#fff}
+  .btn-solid:hover{background:#17594c;transform:translateY(-2px)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#e9f4f1;
+    background:radial-gradient(120% 130% at 15% 0%,#1f6b5c 0%,#123b33 55%,#0d2a24 100%);
+  }
+  .hero-media{position:absolute;inset:0;opacity:.28}
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(13,42,36,.15),rgba(13,42,36,.88));
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    margin:0 0 1.1rem;padding:.35rem .95rem;border-radius:999px;
+    border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);
+    font-size:.82rem;letter-spacing:.08em;color:#d5ece6;
+  }
+  h1{
+    margin:0 0 1.1rem;font-weight:800;color:#fff;
+    font-size:clamp(2rem,5.4vw,3.5rem);line-height:1.18;letter-spacing:-.01em;
+  }
+  h1 span{
+    display:block;margin-top:.65rem;
+    font-size:clamp(1.15rem,2.6vw,1.75rem);font-weight:600;line-height:1.45;
+    color:#a8d6cb;
+  }
+  .hero-lead{
+    max-width:56ch;margin:0 0 1.9rem;
+    font-size:clamp(1rem,1.2vw,1.08rem);color:#cfe4df;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:2.4rem}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+    list-style:none;margin:0;padding:1.7rem 0 0;
+    border-top:1px solid rgba(255,255,255,.16);
+  }
+  .stat-num{display:block;font-size:clamp(1.4rem,2.4vw,2rem);font-weight:800;color:#fff;line-height:1.2}
+  .stat-label{font-size:.85rem;color:#bfdbd4}
+
+  /* Sections */
+  .section{padding:clamp(3rem,6vw,5.5rem) 0}
+  .section-light{background:var(--surface)}
+  .section-dark{background:linear-gradient(160deg,#102b25,#16453c);color:#dbece8}
+  .section-head{max-width:780px;margin-bottom:2rem}
+  .section-tag{
+    margin:0 0 .6rem;font-size:.82rem;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  }
+  h2{
+    margin:0 0 .8rem;font-weight:800;color:var(--primary-deep);
+    font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.25;
+  }
+  h3{font-weight:700;line-height:1.35}
+  .section-desc{margin:0;color:var(--ink-soft)}
+  .section-dark h2{color:#fff}
+  .section-dark .section-desc{color:#b9d6cf}
+  .section-dark .section-tag{color:#f7a48f}
+
+  /* Works */
+  .works-bar{
+    display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.1rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    font:inherit;font-size:.9rem;cursor:pointer;
+    padding:.4rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{border-color:#a9cbc3;color:var(--primary-deep)}
+  .chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.45rem 1rem;min-width:min(320px,100%);
+    transition:border-color .18s,box-shadow .18s;
+  }
+  .search-box svg{flex:0 0 auto;color:var(--primary)}
+  .search-box input{
+    border:none;outline:none;background:transparent;
+    font:inherit;font-size:.95rem;color:var(--ink);width:100%;
+  }
+  .search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,107,92,.15)}
+  .works-count{margin:0 0 1.4rem;font-size:.9rem;color:var(--ink-soft)}
+  .mv-grid{
+    display:grid;gap:1.4rem;
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));
+  }
+  .card{
+    display:flex;flex-direction:column;overflow:hidden;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5cf}
+  .mv-card[hidden]{display:none}
+  .card-media{overflow:hidden;background:#e6efed}
+  .card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+  .card:hover .card-media img{transform:scale(1.04)}
+  .card-body{display:flex;flex-direction:column;gap:.5rem;padding:1.1rem 1.15rem 1.2rem;flex:1}
+  .card-tag{
+    align-self:flex-start;padding:.15rem .65rem;border-radius:999px;
+    font-size:.76rem;font-weight:700;letter-spacing:.04em;
+    background:#e7f1ee;color:var(--primary-deep);
+  }
+  .card h3{margin:.1rem 0 0;font-size:1.12rem;color:var(--primary-deep)}
+  .card-meta{margin:0;font-size:.83rem;color:var(--primary);font-weight:600}
+  .card-text{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-soft)}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+  .like{
+    display:inline-flex;align-items:center;gap:.35rem;
+    font:inherit;font-size:.88rem;cursor:pointer;
+    padding:.34rem .8rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .like svg{width:15px;height:15px}
+  .like:hover{border-color:#f0a08c;color:var(--accent)}
+  .like[aria-pressed="true"]{background:#fdeee9;border-color:#f4a48f;color:#d9532f}
+  .copy-link{
+    font:inherit;font-size:.85rem;cursor:pointer;
+    padding:.34rem .8rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .copy-link:hover{background:#e9f2f0;color:var(--primary-deep);border-color:#bcd6d0}
+  .empty{margin:1.4rem 0 0;padding:1.1rem 1.2rem;border-radius:12px;background:#fff;border:1px dashed #bcd6d0;color:var(--ink-soft);font-size:.94rem}
+
+  /* Studio */
+  .steps{
+    list-style:none;margin:2rem 0 2.6rem;padding:0;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;
+  }
+  .step{
+    display:flex;gap:1rem;padding:1.2rem;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+    border-radius:var(--radius);
+  }
+  .step-num{
+    flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:50%;
+    display:grid;place-items:center;font-weight:800;font-size:.92rem;color:#3a1509;
+    background:linear-gradient(135deg,var(--accent),#f9a184);
+  }
+  .step h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:#f2fbf8}
+  .step p{margin:0;font-size:.94rem;color:#b9d6cf}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .service{
+    padding:1.2rem 1.3rem;border-radius:12px;
+    background:rgba(255,255,255,.05);border-left:3px solid var(--accent);
+  }
+  .service h3{margin:0 0 .45rem;font-size:1.02rem;color:#f2fbf8}
+  .service p{margin:0;font-size:.93rem;color:#b4d1ca}
+
+  /* Insight */
+  .news-grid{
+    display:grid;gap:1.4rem;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+  }
+  .news-card{
+    display:flex;flex-direction:column;overflow:hidden;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .news-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .news-body{display:flex;flex-direction:column;gap:.5rem;padding:1.1rem 1.2rem 1.3rem}
+  .news-date{margin:0;font-size:.82rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}
+  .news-card h3{margin:0;font-size:1.08rem;color:var(--primary-deep)}
+  .news-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:900px}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-item summary{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    cursor:pointer;list-style:none;
+    padding:1.05rem 1.2rem;font-weight:700;font-size:1rem;color:var(--primary-deep);
+  }
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{
+    content:"+";font-size:1.4rem;line-height:1;color:var(--accent);
+    transition:transform .2s ease;
+  }
+  .faq-item[open] summary{background:#f0f6f4}
+  .faq-item[open] summary::after{content:"–"}
+  .faq-a{margin:0;padding:0 1.2rem 1.2rem;font-size:.95rem;color:var(--ink-soft)}
+
+  /* Contact */
+  .contact{
+    background:radial-gradient(110% 130% at 82% 8%,#26594f,#14392f 72%);
+    color:#e6f2ef;
+  }
+  .contact-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:2.6rem;align-items:center}
+  .contact h2{color:#fff}
+  .contact .section-tag{color:#f7a48f}
+  .contact .section-desc{color:#c3dcd6}
+  .contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;font-size:.95rem}
+  .contact-list li{display:flex;gap:.7rem;color:#cfe3de}
+  .contact-list strong{flex:0 0 5.4em;color:#fff;font-weight:600}
+  .contact a{color:#ffd9cc}
+
+  /* Footer */
+  .site-footer{background:#0c231e;color:#a9c6bf;padding:2.9rem 0 1.6rem;font-size:.92rem}
+  .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  .footer-logo{color:#fff;margin-bottom:.7rem}
+  .site-footer h3{margin:0 0 .8rem;font-size:.95rem;color:#fff}
+  .site-footer p{margin:0;max-width:42ch}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  .site-footer a{color:#cfe4df;text-decoration:none}
+  .site-footer a:hover{color:#fff;text-decoration:underline}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:space-between;
+    padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+    font-size:.83rem;color:#8fb0a8;
+  }
+
+  /* Toast, modal, to-top */
+  .toast{
+    position:fixed;left:50%;bottom:1.4rem;z-index:60;
+    transform:translate(-50%,1.2rem);
+    padding:.7rem 1.25rem;border-radius:999px;
+    background:#12231f;color:#fff;font-size:.9rem;
+    box-shadow:0 18px 34px -18px rgba(0,0,0,.7);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;z-index:70;display:none;
+    align-items:center;justify-content:center;padding:1rem;
+    background:rgba(10,25,22,.62);backdrop-filter:blur(3px);
+  }
+  .modal.open{display:flex}
+  .modal-box{
+    position:relative;width:100%;max-width:520px;max-height:90vh;overflow:auto;
+    background:#fff;border-radius:18px;padding:1.7rem 1.6rem;
+    box-shadow:0 40px 70px -30px rgba(0,0,0,.6);
+  }
+  .modal-close{
+    position:absolute;top:.8rem;right:.8rem;
+    width:2.2rem;height:2.2rem;border-radius:50%;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    font-size:1.15rem;line-height:1;
+  }
+  .modal-close:hover{background:#f0f6f4;color:var(--primary-deep)}
+  .modal-box h2{font-size:1.45rem;margin-bottom:.6rem}
+  .modal-note{margin:0 0 1.2rem;font-size:.92rem;color:var(--ink-soft)}
+  .field{display:grid;gap:.35rem;margin-bottom:1rem}
+  .field label{font-size:.9rem;font-weight:600;color:var(--primary-deep)}
+  .field input,.field textarea{
+    width:100%;font:inherit;font-size:.95rem;
+    padding:.72rem .9rem;border-radius:10px;
+    border:1px solid var(--line);background:#fbfdfc;color:var(--ink);resize:vertical;
+  }
+  .field input:focus,.field textarea:focus{
+    outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,107,92,.15);
+  }
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:40;
+    display:none;width:2.8rem;height:2.8rem;border-radius:50%;border:none;
+    background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 14px 26px -14px rgba(15,45,39,.9);
+  }
+  .totop.show{display:grid;place-items:center}
+  .totop:hover{background:var(--primary-deep)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .services{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1fr;gap:1.8rem}
+  }
+  @media (max-width:900px){
+    .nav-toggle{display:inline-flex}
+    .nav-list{
+      position:absolute;top:100%;left:0;right:0;margin-top:.45rem;
+      display:none;flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border:1px solid var(--line);border-radius:14px;
+      padding:.6rem;box-shadow:0 26px 44px -26px rgba(15,45,39,.55);
+    }
+    .nav-list.open{display:flex}
+    .nav-list a{padding:.7rem .9rem;border-radius:10px}
+  }
+  @media (max-width:768px){
+    .stats{grid-template-columns:repeat(2,1fr);gap:1.1rem 1.2rem}
+    .steps{grid-template-columns:1fr}
+    .services{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+    .works-bar{align-items:stretch}
+    .search-box{width:100%}
+    .btn{padding:.8rem 1.35rem;font-size:.97rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.mogumedia-mv.cn/#org",
+      "name":"蘑菇传媒在线MV",
+      "alternateName":"蘑菇传媒",
+      "url":"https://www.mogumedia-mv.cn/",
+      "description":"专注华语音乐影像的制作与发行，提供原创MV在线观看、MV拍摄制作与上线传播服务。",
+      "foundingDate":"2014",
+      "email":"mv@mogumedia.cn",
+      "telephone":"+86-20-8866-2410",
+      "address":{
+        "@type":"PostalAddress",
+        "addressCountry":"CN",
+        "addressRegion":"广东省",
+        "addressLocality":"广州市",
+        "streetAddress":"海珠区新港中路397号3楼"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.mogumedia-mv.cn/#site",
+      "name":"蘑菇传媒在线MV",
+      "url":"https://www.mogumedia-mv.cn/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.mogumedia-mv.cn/#org"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.mogumedia-mv.cn/#works",
+        "query-input":"required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home">
+      <span class="logo-mark" aria-hidden="true">M</span>
+      蘑菇传媒在线MV
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navList" aria-label="打开导航菜单">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      菜单
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#works">精选在线MV</a></li>
+        <li><a href="#studio">制作与发行</a></li>
+        <li><a href="#insight">影像观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&q=60" alt="舞台灯光下的演出现场，蘑菇传媒在线MV的拍摄团队正在记录乐手的现场演出" width="1600" height="900" fetchpriority="high">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">华语音乐影像厂牌 · 成立于 2014</p>
+      <h1>蘑菇传媒在线MV<span>把每一首歌放进真实的画面</span></h1>
+      <p class="hero-lead">我们拍片、剪片、调色，也把完成的原创音乐录影带放到这里，让听众在三分半钟里看见歌的形状。从概念、分镜到上线发行，全部由同一支团队跟进。</p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#works">观看在线MV</a>
+        <button class="btn btn-ghost" type="button" data-open-modal>投递我的作品</button>
+      </div>
+      <ul class="stats">
+        <li><span class="stat-num">12</span><span class="stat-label">年影像制作经验</span></li>
+        <li><span class="stat-num">260+</span><span class="stat-label">支在线MV作品</span></li>
+        <li><span class="stat-num">48</span><span class="stat-label">位合作音乐人</span></li>
+        <li><span class="stat-num">4.9</span><span class="stat-label">观众综合评分</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">在线MV片单</p>
+        <h2>精选在线MV</h2>
+        <p class="section-desc">按风格筛选，或在搜索框里直接找歌名、歌手与拍摄地。每支作品都标注了制作年份与实拍地点，点开即可在线观看。</p>
+      </div>
+
+      <div class="works-bar">
+        <div class="chips" role="group" aria-label="按风格筛选在线MV">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="pop" aria-pressed="false">流行</button>
+          <button class="chip" type="button" data-filter="indie" aria-pressed="false">独立</button>
+          <button class="chip" type="button" data-filter="guofeng" aria-pressed="false">国风</button>
+          <button class="chip" type="button" data-filter="elec" aria-pressed="false">电子</button>
+          <button class="chip" type="button" data-filter="folk" aria-pressed="false">民谣</button>
+          <button class="chip" type="button" data-filter="rock" aria-pressed="false">摇滚</button>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1-4.6 11.1L3 18.1 4.9 20l2.9-2.9A6.5 6.5 0 0 0 10.5 4zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z" fill="currentColor"/></svg>
+          <span class="sr-only">搜索在线MV</span>
+          <input id="mvSearch" type="search" placeholder="搜索歌名、歌手或拍摄地" autocomplete="off">
+        </label>
+      </div>
+
+      <p class="works-count" id="worksCount">共 6 支在线MV</p>
+
+      <div class="mv-grid">
+        <article class="card mv-card" data-tag="pop" data-search="潮汐以北 林砚 流行 烟台 防波堤 一镜到底">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=60" alt="蘑菇传媒在线MV《潮汐以北》画面：歌手林砚站在防波堤上，潮水漫过脚踝" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">流行</span>
+            <h3>《潮汐以北》</h3>
+            <p class="card-meta">林砚 · 2026 · 烟台养马岛</p>
+            <p class="card-text">防波堤上完成的一镜到底，副歌处潮水刚好漫过脚踝，摄影师倒着走完最后四十米。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《潮汐以北》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">1284</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mv-card" data-tag="indie" data-search="盐粒与光 白屿乐队 独立 盐田 自然光 胶片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=60" alt="《盐粒与光》在线MV剧照：白屿乐队成员站在盐田反光板前，夕阳光线强烈" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">独立</span>
+            <h3>《盐粒与光》</h3>
+            <p class="card-meta">白屿乐队 · 2026 · 盐城海边盐田</p>
+            <p class="card-text">盐田实景拍摄，用自然反光替代人工布光，整支画面的颗粒感来自后期胶片曲线模拟。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《盐粒与光》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">972</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mv-card" data-tag="guofeng" data-search="青瓷引 沈枝 国风 器物 古琴 电子低音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=800&q=60" alt="《青瓷引》在线MV截图：沈枝在宋代器物展陈空间里抚琴，冷调光线" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">国风</span>
+            <h3>《青瓷引》</h3>
+            <p class="card-meta">沈枝 · 2026 · 杭州器物展厅</p>
+            <p class="card-text">以宋代器物为线索，把古琴指法与电子低音叠进同一段画面，节奏在第三段突然放空。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《青瓷引》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">1536</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mv-card" data-tag="elec" data-search="夜航信号 陈末 电子 港口 霓虹 水面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=60" alt="《夜航信号》在线MV画面：夜间港口霓虹倒映水面，电子音乐人陈末的背影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">电子</span>
+            <h3>《夜航信号》</h3>
+            <p class="card-meta">陈末 · 2025 · 宁波北仑港</p>
+            <p class="card-text">夜间港口取景，霓虹与水面光斑被剪成可循环的视觉节拍，全片没有一个正脸镜头。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《夜航信号》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">764</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mv-card" data-tag="folk" data-search="候鸟站台 何岸 民谣 火车站 月台 逆光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?auto=format&fit=crop&w=800&q=60" alt="《候鸟站台》在线MV画面：何岸在旧火车站月台弹吉他，自然光逆光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">民谣</span>
+            <h3>《候鸟站台》</h3>
+            <p class="card-meta">何岸 · 2025 · 湖南旧火车站</p>
+            <p class="card-text">一座停运月台上的告别，全片只用自然光与两支手电，收尾镜头保留了远处的汽笛声。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《候鸟站台》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">1102</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mv-card" data-tag="rock" data-search="回声剧场 碎石乐队 摇滚 废弃礼堂 现场录音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=60" alt="《回声剧场》在线MV剧照：碎石乐队在废弃礼堂演出，舞台烟雾与顶灯" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">摇滚</span>
+            <h3>《回声剧场》</h3>
+            <p class="card-meta">碎石乐队 · 2025 · 广州旧礼堂</p>
+            <p class="card-text">现场录音与演出画面同步剪辑，六个机位藏在意想不到的角落，失真效果一概保留。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false" aria-label="为《回声剧场》点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2l-1.3-1.2C6 14.6 3 11.9 3 8.6 3 6.1 5 4 7.5 4c1.5 0 3 .7 3.9 2 .9-1.3 2.4-2 3.9-2C18 4 20 6.1 20 8.6c0 3.3-3 6-7.7 10.4z" fill="currentColor"/></svg>
+                <span class="like-count">845</span>
+              </button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState" hidden>没有找到匹配的在线MV，试试其他风格，或者清空搜索词再筛选一次。</p>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="studio">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">制作与发行</p>
+        <h2>从一句旋律到一支在线MV</h2>
+        <p class="section-desc">所有环节由一支固定团队跟进。我们坚持三个原则：先想清楚为什么拍，再讨论怎么拍；用真实场景代替堆砌布景；把预算留给会被观众记住的镜头。每支在线MV完成后都会进入季度片单，与音乐人一起复盘上线后的观看数据。</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <div>
+            <h3>概念与选曲</h3>
+            <p>和音乐人一起拆解歌词与情绪曲线，确定叙事主题、视觉方向与参考片单，输出一份能直接执行的创意简报。</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <div>
+            <h3>分镜与勘景</h3>
+            <p>完成分镜脚本、场景勘景与拍摄排期，把预算精准分配到最影响画面的环节，避免在无意义的转场上花钱。</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <div>
+            <h3>拍摄与演绎</h3>
+            <p>导演、摄影、灯光与调色团队协同作业，用克制的镜头运动保留歌手的真实表演，现场同步录制可用素材。</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">04</span>
+          <div>
+            <h3>剪辑与在线发行</h3>
+            <p>成片经过色彩校准与声音复核后上线蘑菇传媒在线MV，同步产出竖屏片段、封面与幕后花絮，适配各平台分发。</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="services">
+        <div class="service">
+          <h3>原创MV制作</h3>
+          <p>为单曲提供从概念、分镜到成片交付的完整制作，包含调色与声音校准，交付横屏正片与竖屏版本。</p>
+        </div>
+        <div class="service">
+          <h3>Live现场影像</h3>
+          <p>多机位记录专场演出与音乐节现场，保留观众的声音与现场失真，适合作为巡演回顾与宣传物料。</p>
+        </div>
+        <div class="service">
+          <h3>品牌音乐短片</h3>
+          <p>把品牌想说的话写成旋律，再用影像收尾，时长控制在六十到一百八十秒之间，适合节点传播与线下展陈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">影像观察</p>
+        <h2>音乐影像观察</h2>
+        <p class="section-desc">关于节奏、画幅与成本的实战笔记。我们把近两年上线的三十支在线MV重新拆解，把能复用的经验写成短文。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=60" alt="调音台前的制作人正在校准在线MV的混音轨道" loading="lazy">
+          <div class="news-body">
+            <p class="news-date">2026/11/18 · 观察</p>
+            <h3>三分钟里的呼吸：在线MV的节奏对齐</h3>
+            <p>副歌落在第几秒，决定了观众会不会留下来。把剪辑点与鼓点错开四分之一拍时，画面的呼吸感反而更自然。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=60" alt="排练室里乐队成员对着分镜脚本讨论镜头安排" loading="lazy">
+          <div class="news-body">
+            <p class="news-date">2026/10/06 · 制作手记</p>
+            <h3>小成本独立MV的质感从哪里来</h3>
+            <p>自然光、真实场景与一支定焦镜头，往往比堆器材更能留下记忆点。文中整理了《盐粒与光》在盐田拍摄的三处取舍。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=60" alt="夜晚的演出现场，观众举起手机拍摄舞台并跟随节奏" loading="lazy">
+          <div class="news-body">
+            <p class="news-date">2026/09/22 · 行业</p>
+            <h3>横屏还是竖屏：在线MV的画幅选择</h3>
+            <p>竖屏片段带来更多入口，横屏画面承载完整叙事。先按横屏完成主线，再为副歌单独构图竖屏版本，是目前的稳妥做法。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">问答</p>
+        <h2>关于在线MV的常见问题</h2>
+        <p class="section-desc">观看、投稿与委托制作时最常被问到的几件事，答案都在这里；没找到的话，欢迎直接发邮件来问。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>蘑菇传媒在线MV可以在哪些设备上观看？</summary>
+          <p class="faq-a">页面支持手机、平板与桌面浏览器直接播放。作品同时上线合作音乐平台的官方频道，网络稳定时建议选择高清模式观看，耳机监听能更好分辨现场录音的层次。</p>
+        </details>
+        <details class="faq-item">
+          <summary>投稿原创MV需要满足什么条件？</summary>
+          <p class="faq-a">作品需为投稿者本人或团队拥有版权的音乐录影带，画面清晰度不低于1080P，时长建议在六分钟以内。投递时附上歌名、歌手与一句作品说明即可。</p>
+        </details>
+        <details class="faq-item">
+          <summary>委托制作一支MV的周期大概多久？</summary>
+          <p class="faq-a">常规项目从确认概念到交付成片约需四至六周，其中拍摄集中在一到两天，前期筹备与后期调色各占约一周。档期紧张时可压缩至三周，需提前两周预约。</p>
+        </details>
+        <details class="faq-item">
+          <summary>在线MV的版权归谁所有？</summary>
+          <p class="faq-a">委托制作的作品版权归音乐人所有，我们仅在官网与自有频道保留展示权；投稿作品由作者保留完整版权，可随时申请下架或替换为新版本。</p>
+        </details>
+        <details class="faq-item">
+          <summary>是否提供竖屏版本与幕后花絮？</summary>
+          <p class="faq-a">默认交付横屏正片，可加做竖屏剪辑与十五秒预告；拍摄现场同步记录花絮素材，后期统一整理为幕后短片，与正片一并上线。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="section-tag">投稿与合作</p>
+        <h2>一起做一支会被记住的MV</h2>
+        <p class="section-desc">有歌、有画面想法，或者已经拍完只等上线，都可以把作品交给我们。投递后 3 个工作日内会收到回复；合作意向请在邮件标题里注明“制作委托”或“在线MV投稿”。</p>
+        <div class="hero-actions">
+          <button class="btn btn-accent" type="button" data-open-modal>投递我的作品</button>
+          <a class="btn btn-ghost" href="#works">先看看在线MV</a>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><strong>投稿邮箱</strong><a href="mailto:mv@mogumedia.cn">mv@mogumedia.cn</a></li>
+        <li><strong>商务合作</strong><span>020-8866 2410</span></li>
+        <li><strong>影像空间</strong><span>广州市海珠区新港中路 397 号 3 楼</span></li>
+        <li><strong>开放时间</strong><span>周一至周六 10:00–19:00</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#home">
+          <span class="logo-mark" aria-hidden="true">M</span>
+          蘑菇传媒在线MV
+        </a>
+        <p>专注华语音乐影像的制作与发行，从 2014 年起为独立音乐人与厂牌提供在线MV拍摄、上线与传播支持。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">精选在线MV</a></li>
+          <li><a href="#studio">制作与发行</a></li>
+          <li><a href="#insight">音乐影像观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络我们</h3>
+        <ul>
+          <li><a href="mailto:mv@mogumedia.cn">mv@mogumedia.cn</a></li>
+          <li>020-8866 2410</li>
+          <li>广州市海珠区新港中路 397 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇传媒在线MV 保留所有权利</span>
+      <span>粤ICP备 20260124 号 · 增值电信业务经营许可证 粤B2-20260088</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭投稿窗口">×</button>
+    <p class="section-tag">在线MV投稿</p>
+    <h2 id="modalTitle">把你拍的MV放到这里</h2>
+    <p class="modal-note">留下歌名与联系方式，我们会在 3 个工作日内回复。视频文件可通过邮件发送，无需在此上传。</p>
+    <form id="submitForm" novalidate>
+      <div class="field">
+        <label for="sName">怎么称呼你</label>
+        <input id="sName" name="name" type="text" placeholder="音乐人或团队名称" required>
+      </div>
+      <div class="field">
+        <label for="sWork">作品名称</label>
+        <input id="sWork" name="work" type="text" placeholder="例如：《候鸟站台》" required>
+      </div>
+      <div class="field">
+        <label for="sContact">联系邮箱</label>
+        <input id="sContact" name="contact" type="email" placeholder="name@example.com" required>
+      </div>
+      <div class="field">
+        <label for="sNote">一句话说明</label>
+        <textarea id="sNote" name="note" rows="3" placeholder="风格、时长、拍摄地或想上线的时间"></textarea>
+      </div>
+      <button class="btn btn-solid" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navList = document.getElementById('navList');
+  var navToggle = document.getElementById('navToggle');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.closest('a')){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.mv-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('mvSearch');
+  var countEl = document.getElementById('worksCount');
+  var emptyEl = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var n = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var hay = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || hay.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.hidden = !show;
+      if(show) n++;
+    });
+    countEl.textContent = (q || activeTag !== 'all') ? ('筛选到 ' + n + ' 支在线MV') : ('共 ' + cards.length + ' 支在线MV');
+    emptyEl.hidden = n > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.dataset.filter;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-count');
+      var v = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        numEl.textContent = Math.max(0, v - 1);
+        btn.setAttribute('aria-pressed', 'false');
+      }else{
+        numEl.textContent = v + 1;
+        btn.setAttribute('aria-pressed', 'true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){ ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ return true; }).catch(function(){ return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.mv-card');
+      var title = card.querySelector('h3').textContent.replace(/[《》]/g, '');
+      var url = location.href.split('#')[0] + '#works';
+      copyText(url).then(function(ok){
+        toast(ok ? ('已复制《' + title + '》的在线观看链接') : '复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var form = document.getElementById('submitForm');
+  var lastFocus = null;
+
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    var first = modal.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('[data-open-modal]').forEach(function(b){
+    b.addEventListener('click', openModal);
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){
+    b.addEventListener('click', closeModal);
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){
+      form.reportValidity();
+      return;
+    }
+    closeModal();
+    form.reset();
+    toast('投稿已收到，我们会在 3 个工作日内通过邮箱回复你');
+  });
+})();
+</script>
+</body>
+</html>
